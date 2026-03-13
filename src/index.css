@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+}
+
+:root {
+  background-color: black;
+  color: white;
+}
+
+body {
+  @apply bg-black text-white min-h-screen;
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar for a cosmic feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
